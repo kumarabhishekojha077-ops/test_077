@@ -1,0 +1,10 @@
+{
+  "name": "login-workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix ./KaushalyaKarnataka run start",
+    "android": "npm --prefix ./KaushalyaKarnataka run android",
+    "ios": "npm --prefix ./KaushalyaKarnataka run ios",
+    "web": "npm --prefix ./KaushalyaKarnataka run web"
+  }
+}
